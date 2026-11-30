@@ -1,120 +1,145 @@
 
-* GENERAL PAGE STYLE */
-
-* {
-    box-sizing: border-box;
-}
-
-body {
-    font-family: 'Afacad', sans-serif;
-    background-color: white;
+    body {
+    background: #f7f7f7;
     color: #333333;
-    margin: 0;
-    padding: 0;
-}
+    font-family: "Merriweather Sans", sans-serif;}
 
-/* HEADER */
+section, header {
+    width: 80%;
+    max-width: 800px;
+    margin: auto;}
 
-header {
-    width: 85%;
-    max-width: 1200px;
-    margin: 0 auto;
-    padding: 35px 0;
+/* Typography */
+
+h1, h2 {
+    font-family: "Merriweather", serif;}
+
+h1, h2, blockquote {
+  color: #743B09;}
+
+h1 {font-size: 7.594rem;
+    line-height: 1.1;
+    color: #AE821C;
+    margin: 5rem 0 1rem 0;}
+
+h2 {font-size: 2.250rem;
+    margin: 6rem 0 2rem 0;}
+
+header h2 {
+    font-family: "Merriweather Sans", sans-serif;
+    font-weight: 300;
+    color: #333333;
+    font-style: oblique;
+    margin: 1rem 0 4rem 0;} 
+
+header p 
+    {font-family: "Merriweather Sans", sans-serif;
+    font-size: 1.5rem;
+    font-weight: 300;
+    color: #743B09;}
+
+p, blockquote {
+    margin-bottom: 1.5rem;
+    line-height: 1.5}
+
+blockquote {
+    font-family: "Merriweather", serif;
+    line-height: 1.6;
+    font-style: italic;
+    font-size: 1.5rem;
+    hanging-punctuation: first;
+    text-indent: -0.6rem;
+    margin: 4rem 0 2rem 0;
+    } 
+
+/*-- navigation --*/
+
+.responsivenav {
+    background: #743B09;
+    padding-bottom: 10px;
+    /* font-display: flex; */
     display: flex;
     justify-content: space-between;
     align-items: center;
 }
 
-header h1 {
+#logo {
     font-size: 2rem;
-    margin: 0;
+    color: #f7f7f7;
+    
+    font-weight: 600;
+    padding-left: 35px;
 }
 
-/* NAVIGATION */
+#logo p {
+    font-family: 'Merriweather', serif;
+}
+
+/*-- STYLING LINKS --*/
+
+a {
+    color: #743B09;
+    text-decoration: none;
+    border-bottom: 2px dotted;
+    font-weight: 600;}
+a:hover {
+    color: #AE821C;
+    transition: all 0.3s ease-in-out;}
+
+nav {
+    display: flex;
+    padding: 1.5rem 0;
+    font-size: 0.8rem;
+}
 
 nav ul {
-    display: flex;
-    list-style: none;
-    gap: 30px;
-    margin: 0;
-    padding: 0;
+    text-align: right;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    list-style-type: none;
+    padding-right: 70px;
 }
-
+nav ul li {
+    display: inline;
+    margin: 5px;
+}
 nav a {
-    text-decoration: none;
-    color: #b52d27;
-    font-size: 1.1rem;
-    font-weight: bold;
+    border-bottom: none;
+    text-decoration: none; /* ADD THIS */
+    color: #f7f7f7;
+    padding: 10px;
 }
 
 nav a:hover {
-    color: #333333;
-}
-
-/* MAIN CONTENT */
-
-main {
-    width: 85%;
-    max-width: 1200px;
-    margin: 0 auto;
-    padding: 70px 0;
-}
-
-/* HEADINGS */
-
-h1 {
-    font-size: 3.5rem;
-    color: #333333;
-    margin-bottom: 25px;
-}
-
-h2 {
-    font-size: 2.2rem;
-    margin-bottom: 20px;
-}
-
-/* PARAGRAPHS */
-
-p {
-    font-size: 1.1rem;
-    line-height: 1.6;
-    margin-bottom: 1.5rem;
-}
-
-
-nav a:hover {
-    color: rgb(15, 65, 90);
+    color: #fbd681;
     transition: all 0.3s ease-in-out;
 }
 
-a{
-    color: brown;
-    text-decoration: none;
-    border-bottom: 2px;
-    font-weight: 600;}
-
- a:hover {
-    color: burlywood;
-    transition: 0.3s ease-in-out;}
 
 
-p, blockquote {
-    margin-bottom: 1.5rem;
-    line-height: 1.5} 
+.light {
+    background: #fbd681;
+    padding: 3rem 0;
+} 
 
-.responsivenav {
-    background:none
-    padding; bottom: 0%;
-    font-display: flex;
-    justify-content : space-between;
-    aling-items : centre;}
- 
-footer{
-    background-color: rgb(0, 0, 0);
-    color: rgb(255, 255, 255);
-    text-align: center;
-    padding: 3rem 0;}
-footer a{
-    color: burlywood;}
-footer a :hover {
-    color: aliceblue;}
+.books ul {
+    padding-left: 0;
+    list-style-type: none;
+}
+
+.books li {
+    padding-bottom: 1rem;
+} 
+
+footer {
+   background: #333333;
+   color: #f7f7f7;
+   text-align: center;
+   padding: 3rem 0;
+} 
+footer a {
+    color: #fbd681;
+}
+footer a:hover {
+    color: #f7f7f7;
+}
