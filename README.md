@@ -6,3 +6,5 @@
 
 [Version 3](https://erindeniz.github.io/crocodiles/version3.html)
 
+[Version 4](https://erindeniz.github.io/crocodiles/version4.html)
+
